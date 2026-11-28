@@ -1,31 +1,9 @@
 {
-  "updatedAt": "2026-11-28T14:14:57.729Z",
+  "updatedAt": "2026-11-28T21:47:22.433Z",
   "channels": {
     "channelA": [],
-    "channelB": [
-      {
-        "videoId": "QPzRTL6ExuE",
-        "title": "【華鉈イオの深夜喫茶】第12回✨冬がきた！鍋の具材は何を入れようか🍲【華鉈イオ/StellArt.】#新人vtuber #イオ喫",
-        "thumbnail": "https://i.ytimg.com/vi/QPzRTL6ExuE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QPzRTL6ExuE",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-11-28T13:57:54Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelC": [
-      {
-        "videoId": "mMRBE4cC2_E",
-        "title": "【Minecraft 実況】ブレイズパウダーが山盛り欲しい！！【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/mMRBE4cC2_E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=mMRBE4cC2_E",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-11-28T12:58:45Z",
-        "actualEndTime": null
-      }
-    ],
+    "channelB": [],
+    "channelC": [],
     "channelD": []
   }
 }
