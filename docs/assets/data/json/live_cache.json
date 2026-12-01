@@ -1,9 +1,53 @@
 {
-  "updatedAt": "2026-12-01T00:24:31.076Z",
+  "updatedAt": "2026-12-01T16:40:36.001Z",
   "channels": {
-    "channelA": [],
-    "channelB": [],
-    "channelC": [],
-    "channelD": []
+    "channelA": [
+      {
+        "videoId": "ZDVu0DgZct0",
+        "title": "【#天硝路ろまん生誕祭2026】Dr.ろまんの欲張りバースデー計画！今宵は私の天下じゃ！！グッズ告知もあるよ～🎁【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/ZDVu0DgZct0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ZDVu0DgZct0",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-03T12:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelB": [
+      {
+        "videoId": "Jk7VNytC1fY",
+        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】#9 DLC挑戦🌙『瓦礫の王』ストラゲスを倒すぞ！！※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/Jk7VNytC1fY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Jk7VNytC1fY",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-01T12:57:44Z",
+        "actualEndTime": null
+      }
+    ],
+    "channelC": [
+      {
+        "videoId": "yJ50n88SrHc",
+        "title": "【同時視聴 頭文字D】完全初見 Fourth stage 15話～18話【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/yJ50n88SrHc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yJ50n88SrHc",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-02T11:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "nBw_AwHl6xA",
+        "title": "【グランツーリスモ7】ハンコン3日目‼ 練習だい～～🔥GT7【アイリナ・ゼファリオ  / StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/nBw_AwHl6xA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=nBw_AwHl6xA",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-01T12:57:53Z",
+        "actualEndTime": null
+      }
+    ]
   }
 }
