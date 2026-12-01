@@ -1,42 +1,9 @@
 {
-  "updatedAt": "2026-11-30T11:46:11.183Z",
+  "updatedAt": "2026-12-01T00:24:31.076Z",
   "channels": {
     "channelA": [],
-    "channelB": [
-      {
-        "videoId": "5nEWactmP84",
-        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】#8 初のDLC挑戦🌙強ボス＆新キャラ気になるぞ！！※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/5nEWactmP84/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5nEWactmP84",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-11-30T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelC": [
-      {
-        "videoId": "QnTP5n3VfvM",
-        "title": "【グランツーリスモ７ GT7】レースシタイ✊🔥【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/QnTP5n3VfvM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QnTP5n3VfvM",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-11-30T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "X4FcARczlK4",
-        "title": "【 vtuber 弾き語り】11月最後のピアノ弾き語り歌枠🎹まったりしよ～⛄【アイリナ・ゼファリオ / StellArt.】 #vsinger",
-        "thumbnail": "https://i.ytimg.com/vi/X4FcARczlK4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=X4FcARczlK4",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-11-30T14:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ]
+    "channelB": [],
+    "channelC": [],
+    "channelD": []
   }
 }
