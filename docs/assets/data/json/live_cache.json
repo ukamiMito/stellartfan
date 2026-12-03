@@ -1,62 +1,9 @@
 {
-  "updatedAt": "2026-12-02T14:10:11.575Z",
+  "updatedAt": "2026-12-03T16:37:33.849Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "q3qQrMvvQNs",
-        "title": "【ハイシン -Haishin-】今夜は私のお部屋を紹介する配信です🎵【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/q3qQrMvvQNs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=q3qQrMvvQNs",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-02T12:59:40Z",
-        "actualEndTime": null
-      },
-      {
-        "videoId": "ZDVu0DgZct0",
-        "title": "【#天硝路ろまん生誕祭2026】Dr.ろまんの欲張りバースデー計画！今宵は私の天下じゃ！！グッズ告知もあるよ～🎁【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/ZDVu0DgZct0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ZDVu0DgZct0",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-03T12:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelB": [
-      {
-        "videoId": "qXJDJtbbg7c",
-        "title": "【イオモニ/朝活】最近のコンビニ飯・スイーツ語りをしたい【華鉈イオ/StellArt.】#新人vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/qXJDJtbbg7c/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qXJDJtbbg7c",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-02T21:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      },
-      {
-        "videoId": "HtlGDVbOHLo",
-        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】#10 DLC挑戦🌙新キャラ『葬儀屋』を使ってみたい！※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/HtlGDVbOHLo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=HtlGDVbOHLo",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-02T12:57:41Z",
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
+    "channelB": [],
     "channelC": [],
-    "channelD": [
-      {
-        "videoId": "vTWTa5LFQCM",
-        "title": "【 vtuber 弾き語り】12月最初のピアノ弾き語り⛄今月も癒し配達します🎧【アイリナ・ゼファリオ / StellArt.】 #vsinger",
-        "thumbnail": "https://i.ytimg.com/vi/vTWTa5LFQCM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=vTWTa5LFQCM",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-02T12:58:02Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelD": []
   }
 }
