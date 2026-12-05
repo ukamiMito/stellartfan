@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:00:05.122Z",
+  "updatedAt": "2026-12-05T09:08:21.286Z",
   "channels": {
     "channelA": [
       {
@@ -7,14 +7,25 @@
         "title": "【ミラー配信】「GTWS 2026 ワールドファイナル - 東京」マニュファクチャラーズカップを4人で観戦！【天硝路ろまん / StellArt.】",
         "thumbnail": "https://i.ytimg.com/vi/yuvranIBloA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=yuvranIBloA",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-05T07:45:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-05T07:49:44Z",
         "actualEndTime": null
       }
     ],
     "channelB": [],
     "channelC": [],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "eOSl8JeLlQA",
+        "title": "【 FF9 】#8 完全初見のファイナルファンタジーIX🔥アレクサンドリアにクジャ登場！皆の運命はどうなる⁉【アイリナ・ゼファリオ / StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/eOSl8JeLlQA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=eOSl8JeLlQA",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-05T12:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
