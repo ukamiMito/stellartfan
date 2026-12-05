@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-04T18:02:11.764Z",
+  "updatedAt": "2026-12-05T01:00:05.122Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "yuvranIBloA",
+        "title": "【ミラー配信】「GTWS 2026 ワールドファイナル - 東京」マニュファクチャラーズカップを4人で観戦！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/yuvranIBloA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yuvranIBloA",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-05T07:45:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [],
     "channelC": [],
     "channelD": []
