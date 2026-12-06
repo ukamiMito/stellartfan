@@ -1,8 +1,19 @@
 {
-  "updatedAt": "2026-12-06T16:36:42.960Z",
+  "updatedAt": "2026-12-06T22:57:32.197Z",
   "channels": {
     "channelA": [],
-    "channelB": [],
+    "channelB": [
+      {
+        "videoId": "t0dEWFqFuY0",
+        "title": "【 勝利の女神:#NIKKE 】🎄クリスマスイベ『A.C.P.U.! HO HO HOLD IT!』同時視聴する！豪華フルボイス✨#192【華鉈イオ/StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/t0dEWFqFuY0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=t0dEWFqFuY0",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-07T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelC": [
       {
         "videoId": "PD-ySaNLR0w",
