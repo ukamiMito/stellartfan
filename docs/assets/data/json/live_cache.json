@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-05T18:03:36.129Z",
+  "updatedAt": "2026-12-06T00:09:37.466Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "0SO8snsr4xk",
+        "title": "【F1 2026/生放送同時視聴】「アブダビGP　決勝:ライブ」をみんなで観戦しよう！ついに最終戦！！！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/0SO8snsr4xk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0SO8snsr4xk",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-06T12:30:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      },
+      {
+        "videoId": "cRZN2B0Izvo",
+        "title": "【ミラー配信】「GTWS 2026 ワールドファイナル - 東京」ネイジョンズカップを4人で観戦！※最後に重大告知あり【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/cRZN2B0Izvo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=cRZN2B0Izvo",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-06T06:45:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [],
     "channelC": [],
     "channelD": []
