@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:18:22.711Z",
+  "updatedAt": "2026-12-07T16:23:03.946Z",
   "channels": {
     "channelA": [
       {
@@ -7,36 +7,35 @@
         "title": "【アズールプロミリア】完全初見！話題の新作ファンタジーワールドRPG！！美少女がいっぱいだ～💕【天硝路ろまん / StellArt.】#アズプロ #PR",
         "thumbnail": "https://i.ytimg.com/vi/4RAJwJKdODw/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=4RAJwJKdODw",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-07T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-07T13:01:14Z",
         "actualEndTime": null
       }
     ],
     "channelB": [
       {
-        "videoId": "t0dEWFqFuY0",
-        "title": "【 勝利の女神:#NIKKE 】🎄クリスマスイベ『A.C.P.U.! HO HO HOLD IT!』同時視聴する！豪華フルボイス✨#192【華鉈イオ/StellArt.】#vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/t0dEWFqFuY0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=t0dEWFqFuY0",
+        "videoId": "uNA0PyN87mo",
+        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】#12 参加型🌙初心者集まれ！震度5を目指して頑張るぞ～🔥※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/uNA0PyN87mo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=uNA0PyN87mo",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-07T13:00:00Z",
+        "scheduledStartTime": "2026-12-09T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
-      }
-    ],
-    "channelC": [
+      },
       {
-        "videoId": "PD-ySaNLR0w",
-        "title": "【Minecraft 実況】エンドラ復活させて倒す👊【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/PD-ySaNLR0w/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=PD-ySaNLR0w",
+        "videoId": "3PlqQ0g6OeA",
+        "title": "【グランツーリスモ7】カフェ攻略🔥『ネオクラシック・コンペティション』に挑戦する！！【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/3PlqQ0g6OeA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=3PlqQ0g6OeA",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-07T09:00:00Z",
+        "scheduledStartTime": "2026-12-08T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
+    "channelC": [],
     "channelD": []
   }
 }
