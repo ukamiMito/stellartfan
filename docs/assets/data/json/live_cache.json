@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-06T22:57:32.197Z",
+  "updatedAt": "2026-12-07T04:18:22.711Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "4RAJwJKdODw",
+        "title": "【アズールプロミリア】完全初見！話題の新作ファンタジーワールドRPG！！美少女がいっぱいだ～💕【天硝路ろまん / StellArt.】#アズプロ #PR",
+        "thumbnail": "https://i.ytimg.com/vi/4RAJwJKdODw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4RAJwJKdODw",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-07T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [
       {
         "videoId": "t0dEWFqFuY0",
