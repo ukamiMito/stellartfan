@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-08T05:27:23.321Z",
+  "updatedAt": "2026-12-08T17:12:59.264Z",
   "channels": {
     "channelA": [],
     "channelB": [
+      {
+        "videoId": "IhA6PXYMx1o",
+        "title": "【イオモニ/朝活】ミーハー女の人生を語ろう【華鉈イオ/StellArt.】#新人vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/IhA6PXYMx1o/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=IhA6PXYMx1o",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-09T21:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      },
       {
         "videoId": "uNA0PyN87mo",
         "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】#12 参加型🌙初心者集まれ！震度5を目指して頑張るぞ～🔥※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
@@ -12,30 +22,9 @@
         "scheduledStartTime": "2026-12-09T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
-      },
-      {
-        "videoId": "3PlqQ0g6OeA",
-        "title": "【グランツーリスモ7】カフェ攻略🔥『ネオクラシック・コンペティション』に挑戦する！！【華鉈イオ/StellArt.】#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/3PlqQ0g6OeA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3PlqQ0g6OeA",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-08T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
       }
     ],
     "channelC": [],
-    "channelD": [
-      {
-        "videoId": "xQC5l2KYUoM",
-        "title": "【 vtuber 弾き語り】眠れるピアノ弾き語り🌷ヨルシカさん多めに奏でます🎧【アイリナ・ゼファリオ / StellArt.】 #vsinger",
-        "thumbnail": "https://i.ytimg.com/vi/xQC5l2KYUoM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=xQC5l2KYUoM",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-08T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ]
+    "channelD": []
   }
 }
