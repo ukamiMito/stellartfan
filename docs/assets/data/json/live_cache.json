@@ -1,18 +1,7 @@
 {
-  "updatedAt": "2026-12-07T16:23:03.946Z",
+  "updatedAt": "2026-12-08T05:27:23.321Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "4RAJwJKdODw",
-        "title": "【アズールプロミリア】完全初見！話題の新作ファンタジーワールドRPG！！美少女がいっぱいだ～💕【天硝路ろまん / StellArt.】#アズプロ #PR",
-        "thumbnail": "https://i.ytimg.com/vi/4RAJwJKdODw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=4RAJwJKdODw",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-07T13:01:14Z",
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
     "channelB": [
       {
         "videoId": "uNA0PyN87mo",
@@ -36,6 +25,17 @@
       }
     ],
     "channelC": [],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "xQC5l2KYUoM",
+        "title": "【 vtuber 弾き語り】眠れるピアノ弾き語り🌷ヨルシカさん多めに奏でます🎧【アイリナ・ゼファリオ / StellArt.】 #vsinger",
+        "thumbnail": "https://i.ytimg.com/vi/xQC5l2KYUoM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=xQC5l2KYUoM",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-08T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
