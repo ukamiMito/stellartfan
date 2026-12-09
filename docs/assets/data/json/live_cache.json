@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-08T17:12:59.264Z",
+  "updatedAt": "2026-12-09T02:41:37.613Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "jY5-60lU9Fw",
+        "title": "【アズールプロミリア】完全初見！メインストーリー進めるぞ～✨【天硝路ろまん / StellArt.】#アズプロ #PR",
+        "thumbnail": "https://i.ytimg.com/vi/jY5-60lU9Fw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jY5-60lU9Fw",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-09T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [
       {
         "videoId": "IhA6PXYMx1o",
