@@ -1,53 +1,41 @@
 {
-  "updatedAt": "2026-12-10T05:58:02.367Z",
+  "updatedAt": "2026-12-10T22:52:48.086Z",
   "channels": {
     "channelA": [
       {
-        "videoId": "Jqa_5rEOZoM",
-        "title": "【VRChat】人生初のVRC✨4人でいろんなワールドを冒険するぞ～！！【天硝路ろまん / StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/Jqa_5rEOZoM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Jqa_5rEOZoM",
+        "videoId": "Q3cYy11BIZs",
+        "title": "#10【スナック浪漫】リスナーさんからStellArt.メンバーへの「偏見」集めてみた！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/Q3cYy11BIZs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Q3cYy11BIZs",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-10T13:00:00Z",
+        "scheduledStartTime": "2026-12-11T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
     "channelB": [
       {
-        "videoId": "YHWPyeSSo-8",
-        "title": "【VRChat】初めてのVRChat✨いろんなワールド探索にいきます！！【華鉈イオ/StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/YHWPyeSSo-8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=YHWPyeSSo-8",
+        "videoId": "QCK1Cu6ZfvQ",
+        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】🔰完全初見の初心者と夜を渡る！見守り隊員やるぞ～！※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/QCK1Cu6ZfvQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=QCK1Cu6ZfvQ",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-10T13:00:00Z",
+        "scheduledStartTime": "2026-12-12T03:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      },
+      {
+        "videoId": "4p6-8yU2tVA",
+        "title": "【 Minecraft/雑談 】初マイクラアスレ！！情景アスレチックが綺麗すぎてやばい【華鉈イオ/StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/4p6-8yU2tVA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4p6-8yU2tVA",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-11T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelC": [
-      {
-        "videoId": "nZqcZnyLPyM",
-        "title": "【VRChat #PR 】VRChatってどんな世界なんだろう？✨【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/nZqcZnyLPyM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nZqcZnyLPyM",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-10T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "790xvWDrb2g",
-        "title": "【 VRChat 】初めてのVRChat✨皆で色んなワールド巡るよ～🌷【アイリナ・ゼファリオ  / StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/790xvWDrb2g/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=790xvWDrb2g",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-09T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ]
+    "channelC": [],
+    "channelD": []
   }
 }
