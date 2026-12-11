@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:52:48.086Z",
+  "updatedAt": "2026-12-11T12:03:47.941Z",
   "channels": {
     "channelA": [
       {
@@ -35,7 +35,29 @@
         "actualEndTime": null
       }
     ],
-    "channelC": [],
-    "channelD": []
+    "channelC": [
+      {
+        "videoId": "fgQbhEmqt3o",
+        "title": "【グランツーリスモ７ GT7】念願のトレーニングができると聞いて💪【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/fgQbhEmqt3o/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fgQbhEmqt3o",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-11T11:56:28Z",
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "6Pkl67mzg7U",
+        "title": "【グランツーリスモ7】ハンコン4日目‼ 新コース走りたい🔥＆ライセンスで練習✨GT7【アイリナ・ゼファリオ  / StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/6Pkl67mzg7U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=6Pkl67mzg7U",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-11T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
