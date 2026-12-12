@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:54:24.945Z",
+  "updatedAt": "2026-12-12T22:17:10.429Z",
   "channels": {
     "channelA": [
       {
@@ -11,53 +11,10 @@
         "scheduledStartTime": "2026-12-13T01:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
-      },
-      {
-        "videoId": "vgRn_FSJm7Q",
-        "title": "【生誕祭振り返り】感謝のスパチャ読みや裏話などなど！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/vgRn_FSJm7Q/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=vgRn_FSJm7Q",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-12T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
       }
     ],
-    "channelB": [
-      {
-        "videoId": "QCK1Cu6ZfvQ",
-        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】🔰完全初見の初心者と夜を渡る！見守り隊員やるぞ～！※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/QCK1Cu6ZfvQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QCK1Cu6ZfvQ",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-12T02:57:01Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelC": [
-      {
-        "videoId": "GEH9lhw0D1E",
-        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン 実況】本日お昼ナイトレイン日和🌞🔰※スパチャ禁止【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/GEH9lhw0D1E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=GEH9lhw0D1E",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-12T02:58:44Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "NgDEVi8o6kg",
-        "title": "【 ELDEN RING NIGHTREIGN /ナイトレイン 】初めてのナイトレイン🔥もう戦う準備は出来ている。※スパチャ禁止【アイリナ・ゼファリオ  / StellArt.】#vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/NgDEVi8o6kg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=NgDEVi8o6kg",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-12T02:58:22Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelB": [],
+    "channelC": [],
+    "channelD": []
   }
 }
