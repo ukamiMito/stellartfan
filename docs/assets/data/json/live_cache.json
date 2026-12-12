@@ -1,14 +1,24 @@
 {
-  "updatedAt": "2026-12-11T12:03:47.941Z",
+  "updatedAt": "2026-12-12T05:54:24.945Z",
   "channels": {
     "channelA": [
       {
-        "videoId": "Q3cYy11BIZs",
-        "title": "#10【スナック浪漫】リスナーさんからStellArt.メンバーへの「偏見」集めてみた！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/Q3cYy11BIZs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Q3cYy11BIZs",
+        "videoId": "7jM7m6szD_E",
+        "title": "【グランツーリスモ７部門 全国決勝】「全国都道府県対抗eスポーツ選手権 2026」をミラー配信！一緒に観戦しよう【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/7jM7m6szD_E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=7jM7m6szD_E",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-11T13:00:00Z",
+        "scheduledStartTime": "2026-12-13T01:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      },
+      {
+        "videoId": "vgRn_FSJm7Q",
+        "title": "【生誕祭振り返り】感謝のスパチャ読みや裏話などなど！！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/vgRn_FSJm7Q/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vgRn_FSJm7Q",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-12T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
@@ -19,43 +29,33 @@
         "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】🔰完全初見の初心者と夜を渡る！見守り隊員やるぞ～！※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
         "thumbnail": "https://i.ytimg.com/vi/QCK1Cu6ZfvQ/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=QCK1Cu6ZfvQ",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-12T03:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      },
-      {
-        "videoId": "4p6-8yU2tVA",
-        "title": "【 Minecraft/雑談 】初マイクラアスレ！！情景アスレチックが綺麗すぎてやばい【華鉈イオ/StellArt.】#vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/4p6-8yU2tVA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=4p6-8yU2tVA",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-11T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-12T02:57:01Z",
         "actualEndTime": null
       }
     ],
     "channelC": [
       {
-        "videoId": "fgQbhEmqt3o",
-        "title": "【グランツーリスモ７ GT7】念願のトレーニングができると聞いて💪【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/fgQbhEmqt3o/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=fgQbhEmqt3o",
+        "videoId": "GEH9lhw0D1E",
+        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン 実況】本日お昼ナイトレイン日和🌞🔰※スパチャ禁止【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/GEH9lhw0D1E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GEH9lhw0D1E",
         "status": "live",
         "scheduledStartTime": null,
-        "actualStartTime": "2026-12-11T11:56:28Z",
+        "actualStartTime": "2026-12-12T02:58:44Z",
         "actualEndTime": null
       }
     ],
     "channelD": [
       {
-        "videoId": "6Pkl67mzg7U",
-        "title": "【グランツーリスモ7】ハンコン4日目‼ 新コース走りたい🔥＆ライセンスで練習✨GT7【アイリナ・ゼファリオ  / StellArt.】#vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/6Pkl67mzg7U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=6Pkl67mzg7U",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-11T13:00:00Z",
-        "actualStartTime": null,
+        "videoId": "NgDEVi8o6kg",
+        "title": "【 ELDEN RING NIGHTREIGN /ナイトレイン 】初めてのナイトレイン🔥もう戦う準備は出来ている。※スパチャ禁止【アイリナ・ゼファリオ  / StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/NgDEVi8o6kg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=NgDEVi8o6kg",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-12T02:58:22Z",
         "actualEndTime": null
       }
     ]
