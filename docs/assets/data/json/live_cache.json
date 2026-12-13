@@ -1,20 +1,31 @@
 {
-  "updatedAt": "2026-12-12T22:17:10.429Z",
+  "updatedAt": "2026-12-13T09:42:20.471Z",
   "channels": {
-    "channelA": [
+    "channelA": [],
+    "channelB": [],
+    "channelC": [
       {
-        "videoId": "7jM7m6szD_E",
-        "title": "【グランツーリスモ７部門 全国決勝】「全国都道府県対抗eスポーツ選手権 2026」をミラー配信！一緒に観戦しよう【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/7jM7m6szD_E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=7jM7m6szD_E",
+        "videoId": "j-TZMTDMr_4",
+        "title": "【グランツーリスモ７ GT7】ハンコンで打倒A-10ゴールド✊【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/j-TZMTDMr_4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=j-TZMTDMr_4",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-13T01:00:00Z",
+        "scheduledStartTime": "2026-12-13T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelB": [],
-    "channelC": [],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "lSxs9pcetdU",
+        "title": "【 FF9 】#10 最終回⁉  完全初見のファイナルファンタジーIX🔥ついに...クジャと決戦の時⚔️【アイリナ・ゼファリオ / StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/lSxs9pcetdU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=lSxs9pcetdU",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-13T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
