@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-14T01:22:58.309Z",
+  "updatedAt": "2026-12-14T16:23:31.900Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "UUtlM2wTULo",
+        "title": "【VRChat】VRC初心者が、気になるワールドを巡ってみる！！【天硝路ろまん / StellArt.】#PR",
+        "thumbnail": "https://i.ytimg.com/vi/UUtlM2wTULo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=UUtlM2wTULo",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-15T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [],
     "channelC": [],
     "channelD": []
