@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:23:31.900Z",
+  "updatedAt": "2026-12-15T13:01:58.422Z",
   "channels": {
     "channelA": [
       {
@@ -7,14 +7,47 @@
         "title": "【VRChat】VRC初心者が、気になるワールドを巡ってみる！！【天硝路ろまん / StellArt.】#PR",
         "thumbnail": "https://i.ytimg.com/vi/UUtlM2wTULo/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=UUtlM2wTULo",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-15T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-15T13:00:26Z",
         "actualEndTime": null
       }
     ],
-    "channelB": [],
-    "channelC": [],
-    "channelD": []
+    "channelB": [
+      {
+        "videoId": "0aES2AEsm8I",
+        "title": "【 勝利の女神:#NIKKE 】🎄クリスマスイベ『A.C.P.U.! HO HO HOLD IT!』ストーリー2同時視聴する！#193【華鉈イオ/StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/0aES2AEsm8I/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0aES2AEsm8I",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-15T12:58:03Z",
+        "actualEndTime": null
+      }
+    ],
+    "channelC": [
+      {
+        "videoId": "K0WtR19G9F8",
+        "title": "【MoonSweepers 実況】月面掃除🧹今夜は冒険もしたい✊【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/K0WtR19G9F8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=K0WtR19G9F8",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-15T12:57:26Z",
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "Aavv8vpNxgo",
+        "title": "【グランツーリスモ7】ハンコン5日目‼ さらなる高みを目指して✨GT7【アイリナ・ゼファリオ  / StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/Aavv8vpNxgo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Aavv8vpNxgo",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-15T12:57:45Z",
+        "actualEndTime": null
+      }
+    ]
   }
 }
