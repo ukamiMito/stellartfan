@@ -1,16 +1,27 @@
 {
-  "updatedAt": "2026-12-16T17:37:39.555Z",
+  "updatedAt": "2026-12-16T23:35:32.826Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "CnX3v7lWkh0",
+        "title": "【グランツーリスモ7】ファミリーモードのミニゲームが楽しそうすぎる件。【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/CnX3v7lWkh0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CnX3v7lWkh0",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-16T21:00:33Z",
+        "actualEndTime": null
+      }
+    ],
     "channelB": [
       {
         "videoId": "KrFQbayoYes",
         "title": "【イオモニ/朝活】今年初めて雪を見ました❄【華鉈イオ/StellArt.】#新人vtuber",
         "thumbnail": "https://i.ytimg.com/vi/KrFQbayoYes/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=KrFQbayoYes",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-16T21:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-16T20:58:11Z",
         "actualEndTime": null
       }
     ],
