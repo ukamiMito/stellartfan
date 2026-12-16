@@ -1,18 +1,7 @@
 {
-  "updatedAt": "2026-12-16T06:35:31.687Z",
+  "updatedAt": "2026-12-16T17:37:39.555Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "LyfkF_Z3Qy8",
-        "title": "#4【龍が如く4 伝説を継ぐもの】完全初見！沖縄から神室町へ！！第二部 三章～ ※ネタバレ注意【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/LyfkF_Z3Qy8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=LyfkF_Z3Qy8",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-16T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
     "channelB": [
       {
         "videoId": "KrFQbayoYes",
@@ -21,16 +10,6 @@
         "url": "https://www.youtube.com/watch?v=KrFQbayoYes",
         "status": "upcoming",
         "scheduledStartTime": "2026-12-16T21:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      },
-      {
-        "videoId": "g7A-7bzmsYE",
-        "title": "【ELDEN RING NIGHTREIGN /ナイトレイン】#13 参加型🔥『葬儀屋』ジャーナルを進めていく！※スパチャ禁止【華鉈イオ/StellArt.】#新人vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/g7A-7bzmsYE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=g7A-7bzmsYE",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-16T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
