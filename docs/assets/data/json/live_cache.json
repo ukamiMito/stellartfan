@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:33:40.354Z",
+  "updatedAt": "2026-12-17T10:36:36.272Z",
   "channels": {
     "channelA": [
       {
@@ -14,7 +14,29 @@
       }
     ],
     "channelB": [],
-    "channelC": [],
-    "channelD": []
+    "channelC": [
+      {
+        "videoId": "pmRNFJkSYkQ",
+        "title": "【グランツーリスモ７ GT7】国際Bオールゴールドまであと半分✊🏆【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/pmRNFJkSYkQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=pmRNFJkSYkQ",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-17T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "IBlSrTUj0UA",
+        "title": "【 vtuber 弾き語り】ピアノ弾き語りで歌うよぉぉぉ🎧癒される準備は出来てる⁉【アイリナ・ゼファリオ / StellArt.】 #vsinger",
+        "thumbnail": "https://i.ytimg.com/vi/IBlSrTUj0UA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=IBlSrTUj0UA",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-17T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
