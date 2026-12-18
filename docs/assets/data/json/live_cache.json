@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:46:45.844Z",
+  "updatedAt": "2026-12-18T05:58:08.789Z",
   "channels": {
     "channelA": [
       {
@@ -25,7 +25,39 @@
         "actualEndTime": null
       }
     ],
-    "channelC": [],
-    "channelD": []
+    "channelC": [
+      {
+        "videoId": "Y1Z1X2LLGpg",
+        "title": "【たった今考えたプロポーズの言葉を君に捧ぐよ。】３周年２次会！！お酒飲みながら遊ぶ🙌【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/Y1Z1X2LLGpg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Y1Z1X2LLGpg",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-19T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      },
+      {
+        "videoId": "tzTyqGzUNJs",
+        "title": "【VRChat #PR 】VRChatでStellArt.女子旅✌【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/tzTyqGzUNJs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=tzTyqGzUNJs",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-18T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "nK_VFEBtTOw",
+        "title": "【 VRChat 】初心者のVRChat✨色んなワールドでメンバーと思い出を作る🌷【アイリナ・ゼファリオ  / StellArt.】#PR",
+        "thumbnail": "https://i.ytimg.com/vi/nK_VFEBtTOw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=nK_VFEBtTOw",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-18T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
