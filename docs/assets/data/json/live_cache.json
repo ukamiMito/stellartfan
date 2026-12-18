@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-18T05:58:08.789Z",
+  "updatedAt": "2026-12-18T12:52:22.746Z",
   "channels": {
     "channelA": [
+      {
+        "videoId": "sxM6ICuYHo8",
+        "title": "【たった今考えたプロポーズの言葉を君に捧ぐよ。】結婚しよう。【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/sxM6ICuYHo8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=sxM6ICuYHo8",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-19T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      },
       {
         "videoId": "mxtEQlnv8w4",
         "title": "【VRChat】みんなでワールド巡り！天硝路のおすすめワールドも3人に見せたい✨【天硝路ろまん / StellArt.】#PR",
