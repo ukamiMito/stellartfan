@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:52:22.746Z",
+  "updatedAt": "2026-12-18T18:09:27.299Z",
   "channels": {
     "channelA": [
       {
@@ -11,26 +11,16 @@
         "scheduledStartTime": "2026-12-19T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
-      },
-      {
-        "videoId": "mxtEQlnv8w4",
-        "title": "【VRChat】みんなでワールド巡り！天硝路のおすすめワールドも3人に見せたい✨【天硝路ろまん / StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/mxtEQlnv8w4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=mxtEQlnv8w4",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-18T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
       }
     ],
     "channelB": [
       {
-        "videoId": "qpIphKRlIt4",
-        "title": "【VRChat】ワールド巡り！綺麗な写真もたくさん撮るぞ～～📸【華鉈イオ/StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/qpIphKRlIt4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qpIphKRlIt4",
+        "videoId": "gqK0TdU7apQ",
+        "title": "【たった今考えたプロポーズを君に捧ぐよ。】大事な話があるんだけど、、、いいかな？【華鉈イオ/StellArt.】#Vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/gqK0TdU7apQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gqK0TdU7apQ",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-18T13:00:00Z",
+        "scheduledStartTime": "2026-12-19T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
@@ -45,29 +35,8 @@
         "scheduledStartTime": "2026-12-19T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
-      },
-      {
-        "videoId": "tzTyqGzUNJs",
-        "title": "【VRChat #PR 】VRChatでStellArt.女子旅✌【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/tzTyqGzUNJs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tzTyqGzUNJs",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-18T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
       }
     ],
-    "channelD": [
-      {
-        "videoId": "nK_VFEBtTOw",
-        "title": "【 VRChat 】初心者のVRChat✨色んなワールドでメンバーと思い出を作る🌷【アイリナ・ゼファリオ  / StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/nK_VFEBtTOw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nK_VFEBtTOw",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-18T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ]
+    "channelD": []
   }
 }
