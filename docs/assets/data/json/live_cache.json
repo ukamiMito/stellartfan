@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:00:00.254Z",
+  "updatedAt": "2026-12-19T13:15:58.015Z",
   "channels": {
     "channelA": [
       {
@@ -7,9 +7,9 @@
         "title": "【たった今考えたプロポーズの言葉を君に捧ぐよ。】結婚しよう。【天硝路ろまん / StellArt.】",
         "thumbnail": "https://i.ytimg.com/vi/sxM6ICuYHo8/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=sxM6ICuYHo8",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-19T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-19T13:13:30Z",
         "actualEndTime": null
       }
     ],
@@ -19,34 +19,35 @@
         "title": "【たった今考えたプロポーズを君に捧ぐよ。】大事な話があるんだけど、、、いいかな？【華鉈イオ/StellArt.】#Vtuber",
         "thumbnail": "https://i.ytimg.com/vi/gqK0TdU7apQ/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=gqK0TdU7apQ",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-19T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-19T13:13:24Z",
         "actualEndTime": null
       }
     ],
     "channelC": [
       {
-        "videoId": "Zusw_ivHx8w",
-        "title": "【雑談 配信】47都道府県のリスナーさんと出会いたい🗾初見さん大歓迎✨✨【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/Zusw_ivHx8w/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Zusw_ivHx8w",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-19T06:11:53Z",
-        "actualEndTime": null
-      },
-      {
         "videoId": "Y1Z1X2LLGpg",
         "title": "【たった今考えたプロポーズの言葉を君に捧ぐよ。】３周年２次会！！お酒飲みながら遊ぶ🙌【にうふぁ/StellArt.】",
         "thumbnail": "https://i.ytimg.com/vi/Y1Z1X2LLGpg/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=Y1Z1X2LLGpg",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-19T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-19T13:15:25Z",
         "actualEndTime": null
       }
     ],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "sI4TdobAAr4",
+        "title": "【たった今考えたプロポーズの言葉を君に捧ぐよ。】ゼファのプロポーズで皆メロメロさっ🌹【アイリナ・ゼファリオ  / StellArt.】#vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/sI4TdobAAr4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=sI4TdobAAr4",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-19T13:14:29Z",
+        "actualEndTime": null
+      }
+    ]
   }
 }
