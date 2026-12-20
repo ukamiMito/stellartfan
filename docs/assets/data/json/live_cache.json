@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:21:21.493Z",
+  "updatedAt": "2026-12-20T22:52:55.998Z",
   "channels": {
     "channelA": [
       {
@@ -26,6 +26,17 @@
       }
     ],
     "channelC": [],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "mxU9jiHMZtA",
+        "title": "【 グランツーリスモ7┊#STLA杯 】大会練習1日目🏁 ついにチーム顔合わせ🔥【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/mxU9jiHMZtA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=mxU9jiHMZtA",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-21T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
