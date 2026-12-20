@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:45:55.510Z",
+  "updatedAt": "2026-12-20T14:54:17.639Z",
   "channels": {
     "channelA": [
       {
@@ -7,9 +7,9 @@
         "title": "【VRChat】遊び方いっぱいのVRC✨まだ行ったことのないワールドへGO！！【天硝路ろまん / StellArt.】#PR",
         "thumbnail": "https://i.ytimg.com/vi/p2ONxE3AGn4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=p2ONxE3AGn4",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-20T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-20T12:59:57Z",
         "actualEndTime": null
       }
     ],
@@ -19,32 +19,22 @@
         "title": "【VRChat】🔰初心者の遊び方伝授します！ワールド探索＆写真撮影✨【華鉈イオ/StellArt.】#PR",
         "thumbnail": "https://i.ytimg.com/vi/vkMjQzFz248/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=vkMjQzFz248",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-20T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-20T12:59:17Z",
         "actualEndTime": null
       }
     ],
     "channelC": [],
     "channelD": [
       {
-        "videoId": "qbTbdZVZedA",
-        "title": "【 vtuber 弾き語り】ゲリラ歌枠🎹ピアノ弾き語りでリラックスしよ♫ 初見さん大歓迎🌷【アイリナ・ゼファリオ / StellArt.】 #vsinger",
-        "thumbnail": "https://i.ytimg.com/vi/qbTbdZVZedA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qbTbdZVZedA",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-20T08:01:09Z",
-        "actualEndTime": null
-      },
-      {
         "videoId": "iJt1LASSerA",
         "title": "【 VRChat 】初心者のVRChat✨ワールド巡り！次はどんな世界が待ってるんだ🌷【アイリナ・ゼファリオ  / StellArt.】#PR",
         "thumbnail": "https://i.ytimg.com/vi/iJt1LASSerA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=iJt1LASSerA",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-20T13:00:00Z",
-        "actualStartTime": null,
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-20T12:59:32Z",
         "actualEndTime": null
       }
     ]
