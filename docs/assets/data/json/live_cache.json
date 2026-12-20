@@ -1,42 +1,31 @@
 {
-  "updatedAt": "2026-12-20T14:54:17.639Z",
+  "updatedAt": "2026-12-20T19:21:21.493Z",
   "channels": {
     "channelA": [
       {
-        "videoId": "p2ONxE3AGn4",
-        "title": "【VRChat】遊び方いっぱいのVRC✨まだ行ったことのないワールドへGO！！【天硝路ろまん / StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/p2ONxE3AGn4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=p2ONxE3AGn4",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-20T12:59:57Z",
+        "videoId": "fwbmU4oSLEQ",
+        "title": "【グランツーリスモ7 / #STLA杯】大会練習1日目🔥シリウス-RMN顔合わせ！よろしくお願いします！！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/fwbmU4oSLEQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fwbmU4oSLEQ",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-21T12:30:00Z",
+        "actualStartTime": null,
         "actualEndTime": null
       }
     ],
     "channelB": [
       {
-        "videoId": "vkMjQzFz248",
-        "title": "【VRChat】🔰初心者の遊び方伝授します！ワールド探索＆写真撮影✨【華鉈イオ/StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/vkMjQzFz248/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=vkMjQzFz248",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-20T12:59:17Z",
+        "videoId": "GXEORpUTScI",
+        "title": "【グランツーリスモ7 / #STLA杯】大会チーム練習1日目！ガーネットチーム顔合わせです✨【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/GXEORpUTScI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GXEORpUTScI",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-21T13:00:00Z",
+        "actualStartTime": null,
         "actualEndTime": null
       }
     ],
     "channelC": [],
-    "channelD": [
-      {
-        "videoId": "iJt1LASSerA",
-        "title": "【 VRChat 】初心者のVRChat✨ワールド巡り！次はどんな世界が待ってるんだ🌷【アイリナ・ゼファリオ  / StellArt.】#PR",
-        "thumbnail": "https://i.ytimg.com/vi/iJt1LASSerA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=iJt1LASSerA",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-20T12:59:32Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelD": []
   }
 }
