@@ -1,53 +1,9 @@
 {
-  "updatedAt": "2026-12-21T08:59:22.357Z",
+  "updatedAt": "2026-12-21T19:02:36.193Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "fwbmU4oSLEQ",
-        "title": "【グランツーリスモ7 / #STLA杯】大会練習1日目🔥シリウス-RMN顔合わせ！よろしくお願いします！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/fwbmU4oSLEQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=fwbmU4oSLEQ",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-21T12:30:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelB": [
-      {
-        "videoId": "GXEORpUTScI",
-        "title": "【グランツーリスモ7 / #STLA杯】大会チーム練習1日目！ガーネットチーム顔合わせです✨【華鉈イオ/StellArt.】#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/GXEORpUTScI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=GXEORpUTScI",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-21T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelC": [
-      {
-        "videoId": "9QKRgE5AJG8",
-        "title": "【グランツーリスモ7 / #STLA杯】大会練習✊初心者はどこまでうまくなれるのか！【にうふぁ/StellArt.】#GT7",
-        "thumbnail": "https://i.ytimg.com/vi/9QKRgE5AJG8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=9QKRgE5AJG8",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-21T12:30:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "mxU9jiHMZtA",
-        "title": "【 グランツーリスモ7┊#STLA杯 】大会練習DAY1🏁 ついにチーム顔合わせ🔥頑張ります！【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/mxU9jiHMZtA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=mxU9jiHMZtA",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-21T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ]
+    "channelA": [],
+    "channelB": [],
+    "channelC": [],
+    "channelD": []
   }
 }
