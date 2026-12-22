@@ -1,42 +1,20 @@
 {
-  "updatedAt": "2026-12-22T15:54:45.380Z",
+  "updatedAt": "2026-12-22T21:29:58.992Z",
   "channels": {
-    "channelA": [
+    "channelA": [],
+    "channelB": [
       {
-        "videoId": "vRa813z90kw",
-        "title": "【グランツーリスモ7 / #STLA杯】大会練習2日目🔥今日はスペシャルコーチのイゴールさんに教えてもらうぞー！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/vRa813z90kw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=vRa813z90kw",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-22T12:58:59Z",
+        "videoId": "JT7r3dBu4AU",
+        "title": "【グランツーリスモ7 / #STLA杯】練習3日目✨合同練習します！！ガーネットの強さを見せつけるぞ【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/JT7r3dBu4AU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=JT7r3dBu4AU",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-23T13:00:00Z",
+        "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelB": [],
-    "channelC": [
-      {
-        "videoId": "pUk9dH1qRuA",
-        "title": "【グランツーリスモ7 / #STLA杯】すごすぎる…イゴールさんに教えていただくだなんて🏁✨【にうふぁ/StellArt.】#GT7",
-        "thumbnail": "https://i.ytimg.com/vi/pUk9dH1qRuA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=pUk9dH1qRuA",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-22T12:58:55Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "RAziWHmt7ig",
-        "title": "【 グランツーリスモ7┊#STLA杯 】大会練習DAY2🏁 ついにイゴールさんが⁉今日もたくさん学びます🔥【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/RAziWHmt7ig/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=RAziWHmt7ig",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-22T10:59:36Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelC": [],
+    "channelD": []
   }
 }
