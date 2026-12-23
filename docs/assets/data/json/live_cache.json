@@ -1,20 +1,31 @@
 {
-  "updatedAt": "2026-12-23T01:47:35.960Z",
+  "updatedAt": "2026-12-23T08:50:20.717Z",
   "channels": {
     "channelA": [],
     "channelB": [
       {
-        "videoId": "JT7r3dBu4AU",
-        "title": "【グランツーリスモ7 / #STLA杯】練習3日目✨合同練習します！！ガーネットの強さを見せつけるぞ【華鉈イオ/StellArt.】#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/JT7r3dBu4AU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=JT7r3dBu4AU",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-23T13:00:00Z",
-        "actualStartTime": null,
+        "videoId": "VP7aTEKzC_A",
+        "title": "【グランツーリスモ7 / #STLA杯】個人練習！ドラゴントレイル・シーサイド猛特訓します！！！【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/VP7aTEKzC_A/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VP7aTEKzC_A",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-23T06:10:22Z",
         "actualEndTime": null
       }
     ],
-    "channelC": [],
+    "channelC": [
+      {
+        "videoId": "eH20ldj7nhY",
+        "title": "【グランツーリスモ7 / #STLA杯】自主練じゃ～～🔥タイム縮めたい！！【にうふぁ/StellArt.】#GT7",
+        "thumbnail": "https://i.ytimg.com/vi/eH20ldj7nhY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=eH20ldj7nhY",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-23T05:23:15Z",
+        "actualEndTime": null
+      }
+    ],
     "channelD": []
   }
 }
