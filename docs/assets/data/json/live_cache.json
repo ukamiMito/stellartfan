@@ -1,31 +1,42 @@
 {
-  "updatedAt": "2026-12-23T08:50:20.717Z",
+  "updatedAt": "2026-12-23T16:40:00.524Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "9qq4zD3XDAw",
+        "title": "【グランツーリスモ7 / #STLA杯】大会練習3日目🔥相手チームと合同練習だ～！！！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/9qq4zD3XDAw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9qq4zD3XDAw",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-23T12:58:45Z",
+        "actualEndTime": null
+      }
+    ],
     "channelB": [
       {
-        "videoId": "VP7aTEKzC_A",
-        "title": "【グランツーリスモ7 / #STLA杯】個人練習！ドラゴントレイル・シーサイド猛特訓します！！！【華鉈イオ/StellArt.】#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/VP7aTEKzC_A/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=VP7aTEKzC_A",
+        "videoId": "JT7r3dBu4AU",
+        "title": "【グランツーリスモ7 / #STLA杯】練習3日目✨合同練習します！！ガーネットの強さを見せつけるぞ【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/JT7r3dBu4AU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=JT7r3dBu4AU",
         "status": "live",
         "scheduledStartTime": null,
-        "actualStartTime": "2026-12-23T06:10:22Z",
+        "actualStartTime": "2026-12-23T12:57:29Z",
         "actualEndTime": null
       }
     ],
-    "channelC": [
+    "channelC": [],
+    "channelD": [
       {
-        "videoId": "eH20ldj7nhY",
-        "title": "【グランツーリスモ7 / #STLA杯】自主練じゃ～～🔥タイム縮めたい！！【にうふぁ/StellArt.】#GT7",
-        "thumbnail": "https://i.ytimg.com/vi/eH20ldj7nhY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=eH20ldj7nhY",
+        "videoId": "u31r2Cy0LGU",
+        "title": "【 グランツーリスモ7┊#STLA杯 】大会練習DAY3🏁 皆で合同練習やぁ～🌷真剣に！楽しむ🎵【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/u31r2Cy0LGU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=u31r2Cy0LGU",
         "status": "live",
         "scheduledStartTime": null,
-        "actualStartTime": "2026-12-23T05:23:15Z",
+        "actualStartTime": "2026-12-23T12:58:48Z",
         "actualEndTime": null
       }
-    ],
-    "channelD": []
+    ]
   }
 }
