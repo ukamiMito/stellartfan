@@ -1,42 +1,9 @@
 {
-  "updatedAt": "2026-12-24T16:32:51.504Z",
+  "updatedAt": "2026-12-24T21:37:00.198Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "QkZYKR88Loo",
-        "title": "【グランツーリスモ7 / #STLA杯】大会練習4日目🔥シリウス-RMNで猛特訓！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/QkZYKR88Loo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QkZYKR88Loo",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-24T12:58:58Z",
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
     "channelB": [],
-    "channelC": [
-      {
-        "videoId": "SKnUr_VRT0Y",
-        "title": "【グランツーリスモ7 / #STLA杯】チーム練習じゃああああ✊【にうふぁ/StellArt.】#GT7",
-        "thumbnail": "https://i.ytimg.com/vi/SKnUr_VRT0Y/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=SKnUr_VRT0Y",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-24T12:58:21Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "VNMIUIuInVA",
-        "title": "【 グランツーリスモ7┊#STLA杯 】もくもく自主練🔥富士スピードウェイ！【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/VNMIUIuInVA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=VNMIUIuInVA",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-24T15:17:41Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelC": [],
+    "channelD": []
   }
 }
