@@ -1,18 +1,7 @@
 {
-  "updatedAt": "2026-12-23T21:37:17.375Z",
+  "updatedAt": "2026-12-24T01:58:02.387Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "5hF2oJHENPM",
-        "title": "【グランツーリスモ7 / #STLA杯】大会練習4日目🔥朝の特訓のお時間です！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/5hF2oJHENPM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5hF2oJHENPM",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-23T21:27:46Z",
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
     "channelB": [],
     "channelC": [],
     "channelD": []
