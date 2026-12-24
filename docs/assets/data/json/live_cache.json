@@ -1,9 +1,42 @@
 {
-  "updatedAt": "2026-12-24T01:58:02.387Z",
+  "updatedAt": "2026-12-24T08:54:55.231Z",
   "channels": {
     "channelA": [],
-    "channelB": [],
-    "channelC": [],
-    "channelD": []
+    "channelB": [
+      {
+        "videoId": "hqZgFzm36oY",
+        "title": "【グランツーリスモ7 / #STLA杯】参加型🔥対人戦になれたいので参加型やらせてください！！【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/hqZgFzm36oY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=hqZgFzm36oY",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-24T10:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelC": [
+      {
+        "videoId": "SKnUr_VRT0Y",
+        "title": "【グランツーリスモ7 / #STLA杯】マンツーマンレッスン！？よろしくお願いします🙌【にうふぁ/StellArt.】#GT7",
+        "thumbnail": "https://i.ytimg.com/vi/SKnUr_VRT0Y/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=SKnUr_VRT0Y",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-24T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "EcmNRUNxMp4",
+        "title": "【 耐久歌枠 / 弾き語り】MerryChristmas🎄37曲歌いきったらゼファサンタから皆へプレゼント⁉🎁【アイリナ・ゼファリオ / StellArt.】 #vsinger",
+        "thumbnail": "https://i.ytimg.com/vi/EcmNRUNxMp4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=EcmNRUNxMp4",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-24T07:58:56Z",
+        "actualEndTime": null
+      }
+    ]
   }
 }
