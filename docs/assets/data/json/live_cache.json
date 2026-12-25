@@ -1,9 +1,31 @@
 {
-  "updatedAt": "2026-12-25T01:53:48.056Z",
+  "updatedAt": "2026-12-25T09:04:18.037Z",
   "channels": {
     "channelA": [],
-    "channelB": [],
+    "channelB": [
+      {
+        "videoId": "-_E6w562im4",
+        "title": "【グランツーリスモ7 / #STLA杯】チーム練習5日目🔥今日で仕上げていきます。【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/-_E6w562im4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=-_E6w562im4",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-25T12:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelC": [],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "Lq3VdE81LKE",
+        "title": "【 グランツーリスモ7┊#STLA杯 】自主練🔥みょん殿に教わった事出来るようにする！【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/Lq3VdE81LKE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Lq3VdE81LKE",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-25T05:32:47Z",
+        "actualEndTime": null
+      }
+    ]
   }
 }
