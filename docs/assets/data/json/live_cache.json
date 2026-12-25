@@ -1,53 +1,20 @@
 {
-  "updatedAt": "2026-12-25T16:37:41.901Z",
+  "updatedAt": "2026-12-25T21:38:29.719Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "jVE16NYoo-E",
-        "title": "【グランツーリスモ7 / #STLA杯】大会練習5日目🔥明日は予選…！とことん詰めてくぞー！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/jVE16NYoo-E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=jVE16NYoo-E",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-25T12:56:58Z",
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
     "channelB": [
       {
-        "videoId": "-_E6w562im4",
-        "title": "【グランツーリスモ7 / #STLA杯】チーム練習5日目🔥今日で仕上げていきます。【華鉈イオ/StellArt.】#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/-_E6w562im4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=-_E6w562im4",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-25T11:58:25Z",
+        "videoId": "C_iiCgCL-is",
+        "title": "【グランツーリスモ7 / #STLA杯】ついに予選🔥『発進と停止』1位をとりにいきます。【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/C_iiCgCL-is/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=C_iiCgCL-is",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-26T12:00:00Z",
+        "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelC": [
-      {
-        "videoId": "Xf5wg_uv4Wo",
-        "title": "【グランツーリスモ7 / #STLA杯】今日も今日とて頑張ります✊🚙【にうふぁ/StellArt.】#GT7",
-        "thumbnail": "https://i.ytimg.com/vi/Xf5wg_uv4Wo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Xf5wg_uv4Wo",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-25T12:59:25Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "WLFogNsTyMM",
-        "title": "【 グランツーリスモ7┊#STLA杯 】大会練習DAY5🔥いっぱいいっぱい吸収するぞおお🌷【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/WLFogNsTyMM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=WLFogNsTyMM",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-25T11:57:50Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelC": [],
+    "channelD": []
   }
 }
