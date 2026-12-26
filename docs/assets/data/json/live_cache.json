@@ -1,20 +1,52 @@
 {
-  "updatedAt": "2026-12-26T01:49:22.080Z",
+  "updatedAt": "2026-12-26T08:43:18.722Z",
   "channels": {
     "channelA": [],
     "channelB": [
       {
+        "videoId": "VsJ426gleSk",
+        "title": "【グランツーリスモ7 / #STLA杯】参加型🔥個人練習にお付き合いください！！！！！【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/VsJ426gleSk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VsJ426gleSk",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-26T06:58:48Z",
+        "actualEndTime": null
+      },
+      {
         "videoId": "C_iiCgCL-is",
-        "title": "【グランツーリスモ7 / #STLA杯】ついに予選🔥『発進と停止』1位をとりにいきます。【華鉈イオ/StellArt.】#gt7",
+        "title": "【グランツーリスモ7 / #STLA杯】ついに予選🔥『発進と停止』1位をとりにいきます。コーチと対談企画も、、！？【華鉈イオ/StellArt.】#gt7",
         "thumbnail": "https://i.ytimg.com/vi/C_iiCgCL-is/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=C_iiCgCL-is",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-26T11:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelC": [
+      {
+        "videoId": "L4XHY7swcNo",
+        "title": "【グランツーリスモ7 / #STLA杯】いよいよ予選だあ！！頑張るぞう🚙✨【にうふぁ/StellArt.】#GT7",
+        "thumbnail": "https://i.ytimg.com/vi/L4XHY7swcNo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=L4XHY7swcNo",
         "status": "upcoming",
         "scheduledStartTime": "2026-12-26T12:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelC": [],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "-cP7TFu646o",
+        "title": "【 グランツーリスモ7┊#STLA杯 】予選「発進と停止」🔥絶対成功させてみせる！行くぞおおお【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/-cP7TFu646o/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=-cP7TFu646o",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-26T11:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
