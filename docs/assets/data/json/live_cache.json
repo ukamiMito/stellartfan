@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-26T19:44:24.132Z",
+  "updatedAt": "2026-12-26T23:05:39.732Z",
   "channels": {
     "channelA": [
       {
-        "videoId": "FOMhlN0DyOE",
-        "title": "【グランツーリスモ7 / #STLA杯】大会予選🔥発進と停止で明日のグリッドが決まる…！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/FOMhlN0DyOE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=FOMhlN0DyOE",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-26T12:00:51Z",
+        "videoId": "6cBiTfOelwk",
+        "title": "【グランツーリスモ7 / #STLA杯】大会本番🔥シリウス-RMNの力を魅せる時！！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/6cBiTfOelwk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=6cBiTfOelwk",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-27T09:30:00Z",
+        "actualStartTime": null,
         "actualEndTime": null
       }
     ],
