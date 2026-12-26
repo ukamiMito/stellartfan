@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:19:42.494Z",
+  "updatedAt": "2026-12-26T19:44:24.132Z",
   "channels": {
     "channelA": [
       {
@@ -13,41 +13,8 @@
         "actualEndTime": null
       }
     ],
-    "channelB": [
-      {
-        "videoId": "C_iiCgCL-is",
-        "title": "【グランツーリスモ7 / #STLA杯】ついに予選🔥『発進と停止』1位をとりにいきます。コーチと対談企画も、、！？【華鉈イオ/StellArt.】#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/C_iiCgCL-is/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=C_iiCgCL-is",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-26T11:15:59Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelC": [
-      {
-        "videoId": "L4XHY7swcNo",
-        "title": "【グランツーリスモ7 / #STLA杯】いよいよ予選だあ！！頑張るぞう🚙✨【にうふぁ/StellArt.】#GT7",
-        "thumbnail": "https://i.ytimg.com/vi/L4XHY7swcNo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=L4XHY7swcNo",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-26T11:44:16Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "-cP7TFu646o",
-        "title": "【 グランツーリスモ7┊#STLA杯 】予選「発進と停止」🔥絶対成功させてみせる！行くぞおおお【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/-cP7TFu646o/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=-cP7TFu646o",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-26T11:02:22Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelB": [],
+    "channelC": [],
+    "channelD": []
   }
 }
