@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:37:35.853Z",
+  "updatedAt": "2026-12-27T09:29:20.992Z",
   "channels": {
     "channelA": [
       {
@@ -7,14 +7,47 @@
         "title": "【グランツーリスモ7 / #STLA杯】大会本番🔥シリウス-RMNの力を魅せる時！！【天硝路ろまん / StellArt.】",
         "thumbnail": "https://i.ytimg.com/vi/6cBiTfOelwk/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=6cBiTfOelwk",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-27T09:28:13Z",
+        "actualEndTime": null
+      }
+    ],
+    "channelB": [
+      {
+        "videoId": "5HSTYCZW3Uw",
+        "title": "【グランツーリスモ7 / #STLA杯】大会本番！ガーネットチームの努力と本気見せます！！！【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/5HSTYCZW3Uw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5HSTYCZW3Uw",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-27T09:28:59Z",
+        "actualEndTime": null
+      }
+    ],
+    "channelC": [
+      {
+        "videoId": "KDzSHq6VEfQ",
+        "title": "【グランツーリスモ7 / #STLA杯】ついに本番🔥曲がってくれ俺の車たち！！！【にうふぁ/StellArt.】#GT7",
+        "thumbnail": "https://i.ytimg.com/vi/KDzSHq6VEfQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=KDzSHq6VEfQ",
         "status": "upcoming",
         "scheduledStartTime": "2026-12-27T09:30:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelB": [],
-    "channelC": [],
-    "channelD": []
+    "channelD": [
+      {
+        "videoId": "whWiMWEuRXE",
+        "title": "【 グランツーリスモ7┊#STLA杯 】大会本番🔥根気強く！楽しく！ガーネットチーム本気で行きます！【アイリナ・ゼファリオ  / StellArt.】#vtuber　#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/whWiMWEuRXE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=whWiMWEuRXE",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-27T09:28:05Z",
+        "actualEndTime": null
+      }
+    ]
   }
 }
