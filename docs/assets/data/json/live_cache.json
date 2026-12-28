@@ -1,26 +1,15 @@
 {
-  "updatedAt": "2026-12-28T08:13:05.210Z",
+  "updatedAt": "2026-12-28T19:08:59.906Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "GzNrn8xTHtI",
-        "title": "【グランツーリスモ7 / #STLA杯 】大会の本配信を見ながら振り返る！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/GzNrn8xTHtI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=GzNrn8xTHtI",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-28T12:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
     "channelB": [
       {
-        "videoId": "URPFkahV25Y",
-        "title": "【Steamウィンターセール】この冬遊ぶゲームを探す❄神ゲーはどこじゃああああ【華鉈イオ/StellArt.】#vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/URPFkahV25Y/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=URPFkahV25Y",
+        "videoId": "yqA4Sjan3Cg",
+        "title": "【グランツーリスモ7 / #STLA杯】ガーネット勝利✨公式配信を振り返ります！w/アイリナ・ゼファリオ【華鉈イオ/StellArt.】#gt7",
+        "thumbnail": "https://i.ytimg.com/vi/yqA4Sjan3Cg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yqA4Sjan3Cg",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-28T13:00:00Z",
+        "scheduledStartTime": "2026-12-29T12:30:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
