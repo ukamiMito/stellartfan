@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-27T21:04:43.178Z",
+  "updatedAt": "2026-12-28T01:12:19.597Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "GzNrn8xTHtI",
+        "title": "【グランツーリスモ7 / #STLA杯 】大会の本配信を見ながら振り返る！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/GzNrn8xTHtI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GzNrn8xTHtI",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-28T12:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [],
     "channelC": [],
     "channelD": []
