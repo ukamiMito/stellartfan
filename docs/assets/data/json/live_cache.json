@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:27:16.557Z",
+  "updatedAt": "2026-12-29T10:04:15.574Z",
   "channels": {
     "channelA": [],
     "channelB": [
@@ -14,7 +14,18 @@
         "actualEndTime": null
       }
     ],
-    "channelC": [],
+    "channelC": [
+      {
+        "videoId": "JJtMDzZnM0c",
+        "title": "【頭文字D  Special Stage】走り屋になれる伝説の神ゲー✨もしかして豆腐配達できるのか！？【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/JJtMDzZnM0c/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=JJtMDzZnM0c",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-29T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelD": []
   }
 }
