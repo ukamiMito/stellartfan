@@ -1,31 +1,20 @@
 {
-  "updatedAt": "2026-12-29T10:04:15.574Z",
+  "updatedAt": "2026-12-29T18:05:14.865Z",
   "channels": {
     "channelA": [],
     "channelB": [
       {
-        "videoId": "yqA4Sjan3Cg",
-        "title": "【グランツーリスモ7 / #STLA杯】ガーネット勝利✨公式配信を振り返ります！w/アイリナ・ゼファリオ【華鉈イオ/StellArt.】#gt7",
-        "thumbnail": "https://i.ytimg.com/vi/yqA4Sjan3Cg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=yqA4Sjan3Cg",
+        "videoId": "tRhzU55TPb0",
+        "title": "【華鉈イオの深夜喫茶】第13回✨2026年の振り返りをしましょう！！今年も濃い1年だった！！【華鉈イオ/StellArt.】#新人vtuber #イオ喫",
+        "thumbnail": "https://i.ytimg.com/vi/tRhzU55TPb0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=tRhzU55TPb0",
         "status": "upcoming",
-        "scheduledStartTime": "2026-12-29T12:30:00Z",
+        "scheduledStartTime": "2026-12-30T14:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelC": [
-      {
-        "videoId": "JJtMDzZnM0c",
-        "title": "【頭文字D  Special Stage】走り屋になれる伝説の神ゲー✨もしかして豆腐配達できるのか！？【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/JJtMDzZnM0c/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=JJtMDzZnM0c",
-        "status": "upcoming",
-        "scheduledStartTime": "2026-12-29T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
+    "channelC": [],
     "channelD": []
   }
 }
