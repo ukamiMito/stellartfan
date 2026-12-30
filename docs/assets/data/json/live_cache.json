@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:45:57.205Z",
+  "updatedAt": "2026-12-30T11:21:00.095Z",
   "channels": {
     "channelA": [],
     "channelB": [
@@ -14,7 +14,29 @@
         "actualEndTime": null
       }
     ],
-    "channelC": [],
-    "channelD": []
+    "channelC": [
+      {
+        "videoId": "aopu9teALzs",
+        "title": "【同時視聴 グランツーリスモ】もっと車を楽しみたい🚙実話なのってホント？？【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/aopu9teALzs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=aopu9teALzs",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-30T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "Q_7UxeRkc4U",
+        "title": "【 雑談 配信 】2026年振り返り⭐出会ってくれてありがと～🌷【アイリナ・ゼファリオ / StellArt.】 #vsinger",
+        "thumbnail": "https://i.ytimg.com/vi/Q_7UxeRkc4U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Q_7UxeRkc4U",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-30T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
