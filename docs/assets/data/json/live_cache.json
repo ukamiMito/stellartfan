@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:08:26.816Z",
+  "updatedAt": "2026-12-31T06:30:35.363Z",
   "channels": {
     "channelA": [
       {
@@ -13,8 +13,41 @@
         "actualEndTime": null
       }
     ],
-    "channelB": [],
-    "channelC": [],
-    "channelD": []
+    "channelB": [
+      {
+        "videoId": "Stkxxh4zCV4",
+        "title": "【人生ゲーム for Nintendo Switch】年越しカウントダウン人生ゲーム！！！今年もありがとう！【華鉈イオ/StellArt.】#Vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/Stkxxh4zCV4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Stkxxh4zCV4",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-31T12:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelC": [
+      {
+        "videoId": "p4Yd4RsWx98",
+        "title": "【人生ゲームfor Nintendo Switch】みんなで年越ししましょ～🙌✨【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/p4Yd4RsWx98/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=p4Yd4RsWx98",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-31T12:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "p5DMuesFfNo",
+        "title": "【 vtuber 弾き語り】2026歌い収め‼思いっきり歌って新年を迎えるよ～🌷ピアノ弾き語り【アイリナ・ゼファリオ / StellArt.】 #vsinger",
+        "thumbnail": "https://i.ytimg.com/vi/p5DMuesFfNo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=p5DMuesFfNo",
+        "status": "live",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-31T04:58:49Z",
+        "actualEndTime": null
+      }
+    ]
   }
 }
