@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30T18:44:08.385Z",
+  "updatedAt": "2026-12-31T00:08:26.816Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "OoFJCwf7H8M",
+        "title": "【人生ゲーム for Nintendo Switch】人生ゲームしながらみんなで年越し！今年もありがと～！！✨【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/OoFJCwf7H8M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OoFJCwf7H8M",
+        "status": "upcoming",
+        "scheduledStartTime": "2026-12-31T12:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [],
     "channelC": [],
     "channelD": []
