@@ -1,53 +1,31 @@
 {
-  "updatedAt": "2026-12-31T14:55:49.635Z",
+  "updatedAt": "2026-12-31T21:25:17.073Z",
   "channels": {
     "channelA": [
       {
-        "videoId": "OoFJCwf7H8M",
-        "title": "【人生ゲーム for Nintendo Switch】人生ゲームしながらみんなで年越し！今年もありがと～！！✨【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/OoFJCwf7H8M/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OoFJCwf7H8M",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-31T11:57:42Z",
+        "videoId": "LvgZkkE6jJI",
+        "title": "【 OUTLIER 】新年会🎍NPCに擬態してバレずに生き延びるぞ～！！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/LvgZkkE6jJI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LvgZkkE6jJI",
+        "status": "upcoming",
+        "scheduledStartTime": "2027-01-01T13:00:00Z",
+        "actualStartTime": null,
         "actualEndTime": null
       }
     ],
     "channelB": [
       {
-        "videoId": "Stkxxh4zCV4",
-        "title": "【人生ゲーム for Nintendo Switch】年越しカウントダウン人生ゲーム！！！今年もありがとう！【華鉈イオ/StellArt.】#Vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/Stkxxh4zCV4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Stkxxh4zCV4",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-31T11:58:16Z",
+        "videoId": "0nMvj-kTA4M",
+        "title": "【OUTLIER】人間だとバレるな！！NPCのフリをして変人行動を繰り返せ！！【華鉈イオ/StellArt.】#Vtuber",
+        "thumbnail": "https://i.ytimg.com/vi/0nMvj-kTA4M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0nMvj-kTA4M",
+        "status": "upcoming",
+        "scheduledStartTime": "2027-01-01T13:00:00Z",
+        "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelC": [
-      {
-        "videoId": "p4Yd4RsWx98",
-        "title": "【人生ゲームfor Nintendo Switch】みんなで年越ししましょ～🙌✨【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/p4Yd4RsWx98/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=p4Yd4RsWx98",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-31T12:03:23Z",
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "S3Chg-YF57c",
-        "title": "【 人生ゲーム for Nintendo Switch 】StellArt.皆で年越し人生ゲーム🎉一緒に新年迎えよう～🌷【アイリナ・ゼファリオ  / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/S3Chg-YF57c/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=S3Chg-YF57c",
-        "status": "live",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-31T11:58:15Z",
-        "actualEndTime": null
-      }
-    ]
+    "channelC": [],
+    "channelD": []
   }
 }
