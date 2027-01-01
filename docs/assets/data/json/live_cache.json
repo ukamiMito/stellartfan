@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:12:05.673Z",
+  "updatedAt": "2027-01-01T09:50:59.617Z",
   "channels": {
     "channelA": [
       {
@@ -25,7 +25,29 @@
         "actualEndTime": null
       }
     ],
-    "channelC": [],
-    "channelD": []
+    "channelC": [
+      {
+        "videoId": "wtxGQI2c0oY",
+        "title": "【OUTLIER 配信】新年一発目！！NPCに擬態して鬼の目を欺け👀【にうふぁ/StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/wtxGQI2c0oY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=wtxGQI2c0oY",
+        "status": "upcoming",
+        "scheduledStartTime": "2027-01-01T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
+    "channelD": [
+      {
+        "videoId": "HCzAzGcf3YI",
+        "title": "【 OUTLIER 】新年会だぁ～🐑上手に紛れて勝ち残れ‼ ゼファ紛れるのは得意なのです。【アイリナ・ゼファリオ  / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/HCzAzGcf3YI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HCzAzGcf3YI",
+        "status": "upcoming",
+        "scheduledStartTime": "2027-01-01T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ]
   }
 }
