@@ -1,53 +1,20 @@
 {
-  "updatedAt": "2027-01-01T09:50:59.617Z",
+  "updatedAt": "2027-01-01T18:15:49.407Z",
   "channels": {
-    "channelA": [
-      {
-        "videoId": "LvgZkkE6jJI",
-        "title": "【 OUTLIER 】新年会🎍NPCに擬態してバレずに生き延びるぞ～！！【天硝路ろまん / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/LvgZkkE6jJI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=LvgZkkE6jJI",
-        "status": "upcoming",
-        "scheduledStartTime": "2027-01-01T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
+    "channelA": [],
     "channelB": [
       {
-        "videoId": "0nMvj-kTA4M",
-        "title": "【OUTLIER】人間だとバレるな！！NPCのフリをして変人行動を繰り返せ！！【華鉈イオ/StellArt.】#Vtuber",
-        "thumbnail": "https://i.ytimg.com/vi/0nMvj-kTA4M/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=0nMvj-kTA4M",
+        "videoId": "FA7EB6PL6WQ",
+        "title": "【 勝利の女神:#NIKKE】冬コミケ109✨NIKKEブース徹底調査しました！📸写真付きで振り返っていこう！#c109【華鉈イオ/StellArt.】#PR  #ぶいきゃす",
+        "thumbnail": "https://i.ytimg.com/vi/FA7EB6PL6WQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=FA7EB6PL6WQ",
         "status": "upcoming",
-        "scheduledStartTime": "2027-01-01T13:00:00Z",
+        "scheduledStartTime": "2027-01-02T13:00:00Z",
         "actualStartTime": null,
         "actualEndTime": null
       }
     ],
-    "channelC": [
-      {
-        "videoId": "wtxGQI2c0oY",
-        "title": "【OUTLIER 配信】新年一発目！！NPCに擬態して鬼の目を欺け👀【にうふぁ/StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/wtxGQI2c0oY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=wtxGQI2c0oY",
-        "status": "upcoming",
-        "scheduledStartTime": "2027-01-01T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ],
-    "channelD": [
-      {
-        "videoId": "HCzAzGcf3YI",
-        "title": "【 OUTLIER 】新年会だぁ～🐑上手に紛れて勝ち残れ‼ ゼファ紛れるのは得意なのです。【アイリナ・ゼファリオ  / StellArt.】",
-        "thumbnail": "https://i.ytimg.com/vi/HCzAzGcf3YI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=HCzAzGcf3YI",
-        "status": "upcoming",
-        "scheduledStartTime": "2027-01-01T13:00:00Z",
-        "actualStartTime": null,
-        "actualEndTime": null
-      }
-    ]
+    "channelC": [],
+    "channelD": []
   }
 }
