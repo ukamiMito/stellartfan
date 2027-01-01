@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01T18:15:49.407Z",
+  "updatedAt": "2027-01-01T23:51:12.409Z",
   "channels": {
-    "channelA": [],
+    "channelA": [
+      {
+        "videoId": "aVb5mWRZfNg",
+        "title": "【恐応研式 恐怖診断】診断結果から自分専用のホラゲを作ってくれるらしい！【天硝路ろまん / StellArt.】",
+        "thumbnail": "https://i.ytimg.com/vi/aVb5mWRZfNg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=aVb5mWRZfNg",
+        "status": "upcoming",
+        "scheduledStartTime": "2027-01-02T13:00:00Z",
+        "actualStartTime": null,
+        "actualEndTime": null
+      }
+    ],
     "channelB": [
       {
         "videoId": "FA7EB6PL6WQ",
